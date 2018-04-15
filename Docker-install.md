@@ -13,6 +13,7 @@ ee8a11116705        ansible/awx_task:latest      "/tini -- /bin/sh ..."  8052/tc
 ```
 # prework on Centos 7
 
+host is using 192.168.1.140 IP. a VMware VM running on VMWare Pro workstation on Windows 10.
 
 * Install rpms
 ```
