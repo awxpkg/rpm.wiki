@@ -133,11 +133,16 @@ ee8a11116705        ansible/awx_task:latest      "/tini -- /bin/sh ..."   6 hour
 120793589bdd        ansible/awx_rabbitmq:3.7.4   "docker-entrypoint..."   6 hours ago         Up 6 hours          4369/tcp, 5671-5672/tcp, 15671-15672/tcp, 25672/tcp   rabbitmq
 18566213529e        postgres:9.6                 "docker-entrypoint..."   6 hours ago         Up 6 hours          5432/tcp                                              postgres
 -bash-4.2# docker exec -it postgres bash
+```
+* connecting to postgres DB
+```
 root@18566213529e:/# su postgres
 $ psql
 psql (9.6.8)
 Type "help" for help.
-
+```
+* list out all the table
+```
 postgres=# \l
                                  List of databases
    Name    |  Owner   | Encoding |  Collate   |   Ctype    |   Access privileges
@@ -151,6 +156,170 @@ postgres=# \l
 (4 rows)
 
 postgres=#
+
+```
+* connect to awx PG database
+```
+postgres=# \c awx
+You are now connected to database "awx" as user "postgres".
+awx=# \dt
+```
+* Display all the tabe in AWX db
+```
+
+awx=# \dt
+                                List of relations
+ Schema |                          Name                          | Type  | Owner
+--------+--------------------------------------------------------+-------+-------
+ public | auth_group                                             | table | awx
+ public | auth_group_permissions                                 | table | awx
+ public | auth_permission                                        | table | awx
+ public | auth_user                                              | table | awx
+ public | auth_user_groups                                       | table | awx
+ public | auth_user_user_permissions                             | table | awx
+ public | celery_taskmeta                                        | table | awx
+ public | celery_tasksetmeta                                     | table | awx
+ public | conf_setting                                           | table | awx
+ public | django_content_type                                    | table | awx
+ public | django_migrations                                      | table | awx
+ public | django_session                                         | table | awx
+ public | django_site                                            | table | awx
+ public | djcelery_crontabschedule                               | table | awx
+ public | djcelery_intervalschedule                              | table | awx
+ public | djcelery_periodictask                                  | table | awx
+ public | djcelery_periodictasks                                 | table | awx
+ public | djcelery_taskstate                                     | table | awx
+ public | djcelery_workerstate                                   | table | awx
+ public | main_activitystream                                    | table | awx
+ public | main_activitystream_ad_hoc_command                     | table | awx
+ public | main_activitystream_credential                         | table | awx
+ public | main_activitystream_credential_type                    | table | awx
+ public | main_activitystream_custom_inventory_script            | table | awx
+ public | main_activitystream_group                              | table | awx
+ public | main_activitystream_host                               | table | awx
+ public | main_activitystream_instance_group                     | table | awx
+ public | main_activitystream_inventory                          | table | awx
+ public | main_activitystream_inventory_source                   | table | awx
+ public | main_activitystream_inventory_update                   | table | awx
+ public | main_activitystream_job                                | table | awx
+ public | main_activitystream_job_template                       | table | awx
+ public | main_activitystream_label                              | table | awx
+ public | main_activitystream_notification                       | table | awx
+ public | main_activitystream_notification_template              | table | awx
+ public | main_activitystream_o_auth2_access_token               | table | awx
+ public | main_activitystream_o_auth2_application                | table | awx
+ public | main_activitystream_organization                       | table | awx
+ public | main_activitystream_project                            | table | awx
+ public | main_activitystream_project_update                     | table | awx
+ public | main_activitystream_role                               | table | awx
+ public | main_activitystream_schedule                           | table | awx
+ public | main_activitystream_team                               | table | awx
+ public | main_activitystream_unified_job                        | table | awx
+ public | main_activitystream_unified_job_template               | table | awx
+ public | main_activitystream_user                               | table | awx
+ public | main_activitystream_workflow_job                       | table | awx
+ public | main_activitystream_workflow_job_node                  | table | awx
+ public | main_activitystream_workflow_job_template              | table | awx
+ public | main_activitystream_workflow_job_template_node         | table | awx
+ public | main_adhoccommand                                      | table | awx
+ public | main_adhoccommandevent                                 | table | awx
+ public | main_channelgroup                                      | table | awx
+ public | main_credential                                        | table | awx
+ public | main_credentialtype                                    | table | awx
+ public | main_custominventoryscript                             | table | awx
+ public | main_fact                                              | table | awx
+ public | main_group                                             | table | awx
+ public | main_group_hosts                                       | table | awx
+ public | main_group_inventory_sources                           | table | awx
+ public | main_group_parents                                     | table | awx
+ public | main_host                                              | table | awx
+ public | main_host_inventory_sources                            | table | awx
+ public | main_instance                                          | table | awx
+ public | main_instancegroup                                     | table | awx
+ public | main_instancegroup_instances                           | table | awx
+ public | main_inventory                                         | table | awx
+ public | main_inventory_instance_groups                         | table | awx
+ public | main_inventorysource                                   | table | awx
+ public | main_inventoryupdate                                   | table | awx
+ public | main_inventoryupdateevent                              | table | awx
+ public | main_job                                               | table | awx
+ public | main_jobevent                                          | table | awx
+ public | main_jobevent_hosts                                    | table | awx
+ public | main_jobhostsummary                                    | table | awx
+ public | main_joblaunchconfig                                   | table | awx
+ public | main_joblaunchconfig_credentials                       | table | awx
+ public | main_joborigin                                         | table | awx
+ public | main_jobtemplate                                       | table | awx
+ public | main_label                                             | table | awx
+ public | main_notification                                      | table | awx
+ public | main_notificationtemplate                              | table | awx
+ public | main_oauth2accesstoken                                 | table | awx
+ public | main_oauth2application                                 | table | awx
+ public | main_organization                                      | table | awx
+ public | main_organization_instance_groups                      | table | awx
+ public | main_organization_notification_templates_any           | table | awx
+ public | main_organization_notification_templates_error         | table | awx
+ public | main_organization_notification_templates_success       | table | awx
+ public | main_profile                                           | table | awx
+ public | main_project                                           | table | awx
+ public | main_projectupdate                                     | table | awx
+ public | main_projectupdateevent                                | table | awx
+ public | main_rbac_role_ancestors                               | table | awx
+ public | main_rbac_roles                                        | table | awx
+ public | main_rbac_roles_members                                | table | awx
+ public | main_rbac_roles_parents                                | table | awx
+ public | main_schedule                                          | table | awx
+ public | main_schedule_credentials                              | table | awx
+ public | main_smartinventorymembership                          | table | awx
+ public | main_systemjob                                         | table | awx
+ public | main_systemjobevent                                    | table | awx
+ public | main_systemjobtemplate                                 | table | awx
+ public | main_team                                              | table | awx
+ public | main_towerschedulestate                                | table | awx
+ public | main_unifiedjob                                        | table | awx
+ public | main_unifiedjob_credentials                            | table | awx
+ public | main_unifiedjob_dependent_jobs                         | table | awx
+ public | main_unifiedjob_labels                                 | table | awx
+ public | main_unifiedjob_notifications                          | table | awx
+ public | main_unifiedjobtemplate                                | table | awx
+ public | main_unifiedjobtemplate_credentials                    | table | awx
+ public | main_unifiedjobtemplate_instance_groups                | table | awx
+ public | main_unifiedjobtemplate_labels                         | table | awx
+ public | main_unifiedjobtemplate_notification_templates_any     | table | awx
+ public | main_unifiedjobtemplate_notification_templates_error   | table | awx
+ public | main_unifiedjobtemplate_notification_templates_success | table | awx
+ public | main_usersessionmembership                             | table | awx
+ public | main_workflowjob                                       | table | awx
+ public | main_workflowjobnode                                   | table | awx
+ public | main_workflowjobnode_always_nodes                      | table | awx
+ public | main_workflowjobnode_credentials                       | table | awx
+ public | main_workflowjobnode_failure_nodes                     | table | awx
+ public | main_workflowjobnode_success_nodes                     | table | awx
+ public | main_workflowjobtemplate                               | table | awx
+ public | main_workflowjobtemplatenode                           | table | awx
+ public | main_workflowjobtemplatenode_always_nodes              | table | awx
+ public | main_workflowjobtemplatenode_credentials               | table | awx
+ public | main_workflowjobtemplatenode_failure_nodes             | table | awx
+ public | main_workflowjobtemplatenode_success_nodes             | table | awx
+ public | network_ui_client                                      | table | awx
+ public | network_ui_device                                      | table | awx
+ public | network_ui_interface                                   | table | awx
+ public | network_ui_link                                        | table | awx
+ public | network_ui_topology                                    | table | awx
+ public | network_ui_topologyinventory                           | table | awx
+ public | oauth2_provider_grant                                  | table | awx
+ public | oauth2_provider_refreshtoken                           | table | awx
+ public | social_auth_association                                | table | awx
+ public | social_auth_code                                       | table | awx
+ public | social_auth_nonce                                      | table | awx
+ public | social_auth_partial                                    | table | awx
+ public | social_auth_usersocialauth                             | table | awx
+ public | sso_userenterpriseauth                                 | table | awx
+ public | taggit_tag                                             | table | awx
+ public | taggit_taggeditem                                      | table | awx
+(146 rows)
+
+awx=#
 
 ```
 *END
