@@ -5,7 +5,7 @@ awx packagers still need to understand docker approach to report bugs or triage 
 
 
 * Install rpms
-````
+```
 yum install -y ansible make git python-pip
 pip install --upgrade pip
 ```
@@ -102,9 +102,10 @@ ansible-playbook -i inventory install.yml
 [root@va32lansible03 installer]# date
 Sun Apr 15 00:08:50 EDT 2018
 [root@va32lansible03 installer]#
+```
 
-
-See the containers status
+* See the containers status
+```
 docker logs -f awx_task
 docker logs -f awx_web
 docker logs -f memcached
