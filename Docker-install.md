@@ -322,4 +322,28 @@ awx=# \dt
 awx=#
 
 ```
+* no home dir for postgres
+
+```
+awx=# \q
+could not save history to file "/home/postgres/.psql_history": No such file or directory
+$
+root@18566213529e:/# su postgres
+
+root@18566213529e:/# ls /home
+root@18566213529e:/# mkdir /home/postgres
+root@18566213529e:/# id postgres
+uid=999(postgres) gid=999(postgres) groups=999(postgres),109(ssl-cert)
+root@18566213529e:/#
+root@18566213529e:/# chown -R postgres:postgres /home/postgres
+root@18566213529e:/# set -o emacs
+root@18566213529e:/# su postgres
+$ ls
+bin  boot  dev  docker-entrypoint-initdb.d  docker-entrypoint.sh  etc  home  lib  lib64  media  mnt  opt  proc  root  run  sbin  srv  sys  tmp  usr  var
+$ pwd
+/
+$
+root@18566213529e:/#
+
+```
 * END
