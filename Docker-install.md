@@ -1,7 +1,6 @@
 # Overview
-AWX team only support container type of install.
-awx packagers still need to understand docker approach to report bugs or triage issues.
-
+* AWX team currently(04/15/2018) [only support container type of install](https://github.com/ansible/awx/issues/989).
+* AWX packagers still need to understand docker approach to report bugs or triage issues.
 * Goal of following procedure is to have following 5 containers running on a CentOS 7 host
 ```
 CONTAINER ID        IMAGE                        COMMAND                 PORTS                                                 NAMES
