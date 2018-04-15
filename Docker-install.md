@@ -19,7 +19,7 @@ host is using 192.168.1.140 IP. a VMware VM running on VMWare Pro workstation on
 yum install -y ansible make git python-pip
 pip install --upgrade pip
 ```
-* Install docker
+* [Install docker on CentOS 7](https://www.server-world.info/en/note?os=CentOS_7&p=docker&f=1)
 ```
 yum install -y docker
 pip install docker-py
