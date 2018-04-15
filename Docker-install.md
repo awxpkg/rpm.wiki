@@ -1,6 +1,16 @@
 # Overview
 AWX team only support container type of install.
 awx packagers still need to understand docker approach to report bugs or triage issues.
+
+* Goal of following procedure is to have following 5 containers running on a CentOS 7 host
+```
+CONTAINER ID        IMAGE                        COMMAND                 PORTS                                                 NAMES
+ee8a11116705        ansible/awx_task:latest      "/tini -- /bin/sh ..."  8052/tcp                                              awx_task
+9983de56953f        ansible/awx_web:latest       "/tini -- /bin/sh ..."  0.0.0.0:80->8052/tcp                                  awx_web
+777c40f8a906        memcached:alpine             "docker-entrypoint..."  11211/tcp                                             memcached
+120793589bdd        ansible/awx_rabbitmq:3.7.4   "docker-entrypoint..."  4369/tcp, 5671-5672/tcp, 15671-15672/tcp, 25672/tcp   rabbitmq
+18566213529e        postgres:9.6                 "docker-entrypoint..."  5432/tcp                                              postgres
+```
 # prework on Centos 7
 
 
