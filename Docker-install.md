@@ -165,8 +165,8 @@ You are now connected to database "awx" as user "postgres".
 awx=# \dt
 ```
 * Display all the tabe in AWX db
-```
 
+```
 awx=# \dt
                                 List of relations
  Schema |                          Name                          | Type  | Owner
@@ -322,4 +322,4 @@ awx=# \dt
 awx=#
 
 ```
-*END
+* END
