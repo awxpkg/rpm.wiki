@@ -99,9 +99,15 @@ ansible-playbook -i inventory install.yml
 * See the running container after above ansible playbook.
 
 ```
-[root@va32lansible03 installer]# date
-Sun Apr 15 00:08:50 EDT 2018
-[root@va32lansible03 installer]#
+-bash-4.2# docker  ps
+CONTAINER ID        IMAGE                        COMMAND                  CREATED             STATUS              PORTS                                                 NAMES
+ee8a11116705        ansible/awx_task:latest      "/tini -- /bin/sh ..."   3 minutes ago       Up 3 minutes        8052/tcp                                              awx_task
+9983de56953f        ansible/awx_web:latest       "/tini -- /bin/sh ..."   3 minutes ago       Up 3 minutes        0.0.0.0:80->8052/tcp                                  awx_web
+777c40f8a906        memcached:alpine             "docker-entrypoint..."   5 minutes ago       Up 5 minutes        11211/tcp                                             memcached
+120793589bdd        ansible/awx_rabbitmq:3.7.4   "docker-entrypoint..."   5 minutes ago       Up 5 minutes        4369/tcp, 5671-5672/tcp, 15671-15672/tcp, 25672/tcp   rabbitmq
+18566213529e        postgres:9.6                 "docker-entrypoint..."   5 minutes ago       Up 5 minutes        5432/tcp                                              postgres
+-bash-4.2#
+
 ```
 
 * See the containers status
