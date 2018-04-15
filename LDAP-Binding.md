@@ -50,7 +50,7 @@ ldap://ldap.forumsys.com:389
 ```
 **ldap bind dn:**
 ```
-CN=<user>,OU=<serviceaccount>,DC=example,DC=com
+cn=read-only-admin,dc=example,dc=com
 ```
 **ldap bind password:**
 ```
