@@ -35,4 +35,52 @@ The list of users and groups available are displayed above.  For searching, edit
 ```
 
 
+```
+For completeness, these are the obfuscated settings i have used:
+
+Sub category: ldap
+
+ldap server uri:
+ldap://fqdn:389
+
+ldap bind dn:
+CN=<user>,OU=<serviceaccount>,DC=some,DC=com
+
+ldap bind password:
+******
+
+ldap user dn template:
+blank
+
+ldap group type: (copied from video)
+GroupOfNamesType
+
+ldap require group: (blank now)
+blank
+
+ldap deny group:
+blank
+
+ldap start tls:
+off
+
+ldap user search: (works now)
+[ "DC=some,DC=com", "SCOPE_SUBTREE", "(sAMAccountName=%(user)s)" ]
+
+ldap group search: (works now)
+[ "DC=some,DC=com", "SCOPE_SUBTREE", "(objectClass=groupOfNames)" ]
+
+ldap user attribute map:
+{ "first_name": "givenName", "last_name": "sn", "email": "mail" }
+
+ldap user flags by group:
+{ "is_superuser": "CN=<your admin group>,OU=whatever,DC=some,DC=com" }
+
+ldap organization map:
+{ "yourORG": { "admins": "OU=<your admin group>,OU=whatever,DC=some,DC=com", "remove_users": false, "remove_admins": false, "users": true } }
+
+ldap team map: (we dont realy use one)
+{ "Linux": { "organization": "yourORG", "users": "CN=<your admins linux group>,OU=whatever,DC=some,DC=com", "remove": false } }
+```
+
 
