@@ -120,3 +120,37 @@ docker logs -f postgres
 ```
 
 * Check http://192.168.1.140
+
+## more docker admin examples
+* Start
+* connecting to postgresql container
+```
+-bash-4.2# docker ps
+CONTAINER ID        IMAGE                        COMMAND                  CREATED             STATUS              PORTS                                                 NAMES
+ee8a11116705        ansible/awx_task:latest      "/tini -- /bin/sh ..."   6 hours ago         Up 9 minutes        8052/tcp                                              awx_task
+9983de56953f        ansible/awx_web:latest       "/tini -- /bin/sh ..."   6 hours ago         Up 6 hours          0.0.0.0:80->8052/tcp                                  awx_web
+777c40f8a906        memcached:alpine             "docker-entrypoint..."   6 hours ago         Up 6 hours          11211/tcp                                             memcached
+120793589bdd        ansible/awx_rabbitmq:3.7.4   "docker-entrypoint..."   6 hours ago         Up 6 hours          4369/tcp, 5671-5672/tcp, 15671-15672/tcp, 25672/tcp   rabbitmq
+18566213529e        postgres:9.6                 "docker-entrypoint..."   6 hours ago         Up 6 hours          5432/tcp                                              postgres
+-bash-4.2# docker exec -it postgres bash
+root@18566213529e:/# su postgres
+$ psql
+psql (9.6.8)
+Type "help" for help.
+
+postgres=# \l
+                                 List of databases
+   Name    |  Owner   | Encoding |  Collate   |   Ctype    |   Access privileges
+-----------+----------+----------+------------+------------+-----------------------
+ awx       | awx      | UTF8     | en_US.utf8 | en_US.utf8 |
+ postgres  | postgres | UTF8     | en_US.utf8 | en_US.utf8 |
+ template0 | postgres | UTF8     | en_US.utf8 | en_US.utf8 | =c/postgres          +
+           |          |          |            |            | postgres=CTc/postgres
+ template1 | postgres | UTF8     | en_US.utf8 | en_US.utf8 | =c/postgres          +
+           |          |          |            |            | postgres=CTc/postgres
+(4 rows)
+
+postgres=#
+
+```
+*END
