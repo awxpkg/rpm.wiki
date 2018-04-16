@@ -9,7 +9,7 @@
 -bash-4.2#
 
 ```
-* install um.
+* install rh-git29 from SCL.
 
 ```
 yum -y install rh-git29-git-all
