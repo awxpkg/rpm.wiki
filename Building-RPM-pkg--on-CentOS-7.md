@@ -1,3 +1,28 @@
+
+# OS prep
+* Using rpm pkgs from SCL
+
+```bash
+-bash-4.2# ls -l /etc/yum.repos.d/*SCL*
+-rw-r--r-- 1 root root 916 May 23  2016 /etc/yum.repos.d/CentOS-SCLo-scl.repo
+-rw-r--r-- 1 root root 892 May 23  2016 /etc/yum.repos.d/CentOS-SCLo-scl-rh.repo
+-bash-4.2#
+
+```
+* install um.
+
+```
+yum -y install rh-git29-git-all
+
+-bash-4.2# cat /etc/profile.d/rh-git29.sh
+#!/bin/bash
+
+source /opt/rh/rh-git29/enable
+export X_SCLS="`scl enable rh-git29 'echo $X_SCLS'`"
+-bash-4.2#
+
+```
+# Building script using docker approach.
 ```bash
 #!/bin/sh
 
