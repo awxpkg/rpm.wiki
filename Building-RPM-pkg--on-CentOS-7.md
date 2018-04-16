@@ -22,7 +22,7 @@ export X_SCLS="`scl enable rh-git29 'echo $X_SCLS'`"
 -bash-4.2#
 
 ```
-# Building script using docker approach.
+# [Building script using docker approach.](https://github.com/MrMEEE/awx-build/)
 ```bash
 #!/bin/sh
 
