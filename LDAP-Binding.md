@@ -1,3 +1,8 @@
+# Overview
+
+* This wiki use pulic, online LDAP server to bind with AWX. 
+
+# Procedure
 * Do a test on your centos 7
 
 ```
