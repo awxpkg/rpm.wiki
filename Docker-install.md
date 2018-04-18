@@ -132,8 +132,8 @@ docker logs -f postgres
 * Check http://192.168.1.140
 
 ## more docker admin examples
-* Start
-* connecting to postgresql container
+
+* See existing running containers
 ```
 -bash-4.2# docker ps
 CONTAINER ID        IMAGE                        COMMAND                  CREATED             STATUS              PORTS                                                 NAMES
