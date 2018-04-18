@@ -152,7 +152,8 @@ $ psql
 psql (9.6.8)
 Type "help" for help.
 ```
-* list out all the table
+* List out all the database.
+
 ```
 postgres=# \l
                                  List of databases
@@ -169,13 +170,17 @@ postgres=# \l
 postgres=#
 
 ```
-* connect to awx PG database
+* Connect to awx db.
+
 ```
 postgres=# \c awx
 You are now connected to database "awx" as user "postgres".
 awx=# \dt
 ```
-* Display all the tabe in AWX db
+
+* Display all the tabes in AWX db.
+
+conf_setting is table we like to see. 
 
 ```
 awx=# \dt
@@ -199,6 +204,7 @@ awx=#
 ```
 * list out current stored keys in conf_setting.
 
+Following example doesn't have a LDAP correct settings.
 ```
 awx=# select key from conf_setting where key like '%';
                      key
@@ -214,7 +220,9 @@ awx=# select key from conf_setting where key like '%';
 awx=#
 
 ```
-* no home dir for postgres
+## Errors
+
+* No home dir for postgres user on centos 7 host.
 
 ```
 awx=# \q
@@ -227,6 +235,10 @@ root@18566213529e:/# mkdir /home/postgres
 root@18566213529e:/# id postgres
 uid=999(postgres) gid=999(postgres) groups=999(postgres),109(ssl-cert)
 root@18566213529e:/#
+```
+
+* Fix:
+```
 root@18566213529e:/# chown -R postgres:postgres /home/postgres
 root@18566213529e:/# set -o emacs
 root@18566213529e:/# su postgres
