@@ -1,5 +1,13 @@
 
 # OS prep
+
+* rpmbuild environment setup
+
+```
+yum install -y rpm-build redhat-rpm-config
+mkdir -p ~/rpmbuild/{BUILD,RPMS,SOURCES,SPECS,SRPMS}
+echo '%_topdir %(echo $HOME)/rpmbuild' > ~/.rpmmacros
+```
 * Using rpm pkgs from SCL
 
 ```bash
