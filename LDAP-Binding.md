@@ -1,6 +1,7 @@
 # Overview
 
 * This wiki procedure use online LDAP test server from ldap.forumsys.com.
+  * So we don't have to spend time on debugging others' LDAP environment.
 * Goal is to have ***tesla*** scientist be able to login since he is in Scientist LDAP OU group. 
 * Tested on AWX 1.0.5.23 on CentOS 7.4 using docker install. 
 
