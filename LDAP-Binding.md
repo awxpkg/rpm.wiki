@@ -9,12 +9,7 @@
 * Do a ldapsearch test on your AWX. 
   * This confirm your network and ldap.forumsys.com server are working.
   * We should see the [whole ldapserach output](https://github.com/awxpkg/rpm/blob/master/docs/ldap.forumsys.com.ldap.md).
-
-
-
-* http://www.forumsys.com/tutorials/integration-how-to/ldap/online-ldap-test-server/
-
-Here are the credentials for an Online LDAP Test Server that you can use for testing your applications that require LDAP-based authentication.  Our goal is to eliminate theneed for you to downloa90d, install and configure an LDAP sever for testing. If all you need is to test connectivity and authentication against a few identities, you have come to the right place.  If you find this useful or would like us to enhance/modify this test LDAP server, please leave a comment.
+* Read [online LDAP test server from ldap.forumsys.com.](http://www.forumsys.com/tutorials/integration-how-to/ldap/online-ldap-test-server/)
 
 * LDAP Server Information (read-only access):
 
@@ -46,7 +41,7 @@ LDAP-Users
 The list of users and groups available are displayed above.  For searching, editing and maintaining your own LDAP server, or for connecting to this Online Test LDAP instance, we recommend Apache Directory Studio.
 ```
 
-* For completeness, these are the obfuscated settings i have used:
+## LDAP auth setting in AWX.
 
 * Sub category: ldap
 
