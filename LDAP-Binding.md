@@ -13,7 +13,6 @@
 ```
 ldapsearch -x -H ldap://ldap.forumsys.com -D "uid=tesla,dc=example,dc=com" \
        -b "dc=example,dc=com" -w password
-# extended LDIF
 ```
 * Read [online LDAP test server from ldap.forumsys.com.](http://www.forumsys.com/tutorials/integration-how-to/ldap/online-ldap-test-server/)
 
