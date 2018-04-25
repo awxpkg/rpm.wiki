@@ -9,7 +9,7 @@
 # Procedure
 * Do a ldapsearch test on your AWX. 
   * This confirm your network and ldap.forumsys.com server are working.
-  * We should see the [whole ldapserach output](https://github.com/awxpkg/rpm/blob/master/docs/ldap.forumsys.com.ldap.md).
+  * We should see [LDIF output from following command](https://github.com/awxpkg/rpm/blob/master/docs/ldap.forumsys.com.ldap.md).
 ```
 ldapsearch -x -H ldap://ldap.forumsys.com -D "uid=tesla,dc=example,dc=com" \
        -b "dc=example,dc=com" -w password
