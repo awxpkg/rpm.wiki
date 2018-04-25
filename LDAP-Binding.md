@@ -1,9 +1,9 @@
 # Overview
 
-* This wiki use pulic, online LDAP server to bind with AWX. 
+* This wiki use public, online LDAP test server from ldap.forumsys.com.
 
 # Procedure
-* Do a test on your centos 7
+* Do a test on your centos 7 first. This confirm your network and ldap.forumsys.com server are working.
 
 ```
 -bash-4.2# ldapsearch -W -h ldap.forumsys.com -D "uid=tesla,dc=example,dc=com" -b "dc=example,dc=com"
