@@ -100,7 +100,7 @@ off
 **ldap organization map:**
 ```
 {
-  “EXAMPLE”: {
+  "Default": {
    "admins": "CN= Admins,ou=admins,dc=example,dc=com”,
    "remove_admins": false,
    "remove_users": false,
@@ -111,6 +111,7 @@ off
 }
 ```
 **ldap team map:**
+
 ```
 {
  "Scientists": {
@@ -121,6 +122,7 @@ off
 }
 ```
 # Debug
+
 * see the login status from awx_web.
 
 ```
