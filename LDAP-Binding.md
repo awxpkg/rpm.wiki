@@ -125,7 +125,13 @@ off
  }
 }
 ```
+# Debug
+* see the login status from awx_web.
 
+```
+ docker logs -f awx_web
+```
+* end
 # Errors
 * Failed to map the username to a DN.
 
