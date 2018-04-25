@@ -1,6 +1,6 @@
 # Overview
 
-* This wiki procedure use online LDAP test server from ldap.forumsys.com.
+* This wiki procedure use [online LDAP test server from ldap.forumsys.com.](http://www.forumsys.com/tutorials/integration-how-to/ldap/online-ldap-test-server/)
   * So we don't have to spend time on debugging others' LDAP environment.
 * Goal is to have ***tesla*** scientist be able to login since he is in Scientist LDAP OU group. 
 * Tested on AWX 1.0.5.23 on CentOS 7.4 using docker install. 
@@ -14,7 +14,7 @@
 
 * http://www.forumsys.com/tutorials/integration-how-to/ldap/online-ldap-test-server/
 
-Here are the credentials for an Online LDAP Test Server that you can use for testing your applications that require LDAP-based authentication.  Our goal is to eliminate theneed for you to download, install and configure an LDAP sever for testing. If all you need is to test connectivity and authentication against a few identities, you have come to the right place.  If you find this useful or would like us to enhance/modify this test LDAP server, please leave a comment.
+Here are the credentials for an Online LDAP Test Server that you can use for testing your applications that require LDAP-based authentication.  Our goal is to eliminate theneed for you to downloa90d, install and configure an LDAP sever for testing. If all you need is to test connectivity and authentication against a few identities, you have come to the right place.  If you find this useful or would like us to enhance/modify this test LDAP server, please leave a comment.
 
 * LDAP Server Information (read-only access):
 
