@@ -1,6 +1,7 @@
 # Overview
 
 * This wiki procedure use online LDAP test server from ldap.forumsys.com.
+* Goal is to have ***tesla*** scientist be able to login since he is in Scientist LDAP OU group. 
 
 # Procedure
 * Do a test on your centos 7 first. 
