@@ -1,6 +1,6 @@
 # Overview
 
-* This wiki use public, online LDAP test server from ldap.forumsys.com.
+* This wiki procedure use online LDAP test server from ldap.forumsys.com.
 
 # Procedure
 * Do a test on your centos 7 first. This confirm your network and ldap.forumsys.com server are working.
