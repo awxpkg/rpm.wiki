@@ -7,7 +7,7 @@
 # Procedure
 * Do a ldapsearch test on your AWX. 
   * This confirm your network and ldap.forumsys.com server are working.
-  * The output is long but acceptable since it give us the whole LDAP structure for example.com.
+  * We should see the [whole ldapserach output](https://github.com/awxpkg/rpm/blob/master/docs/ldap.forumsys.com.ldap.md).
 
 
 
