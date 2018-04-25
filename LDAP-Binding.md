@@ -10,6 +10,11 @@
 * Do a ldapsearch test on your AWX. 
   * This confirm your network and ldap.forumsys.com server are working.
   * We should see the [whole ldapserach output](https://github.com/awxpkg/rpm/blob/master/docs/ldap.forumsys.com.ldap.md).
+```
+ldapsearch -x -H ldap://ldap.forumsys.com -D "uid=tesla,dc=example,dc=com" \
+       -b "dc=example,dc=com" -w password
+# extended LDIF
+```
 * Read [online LDAP test server from ldap.forumsys.com.](http://www.forumsys.com/tutorials/integration-how-to/ldap/online-ldap-test-server/)
 
 * LDAP Server Information (read-only access):
