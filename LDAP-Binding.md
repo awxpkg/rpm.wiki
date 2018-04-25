@@ -4,8 +4,8 @@
 
 # Procedure
 * Do a test on your centos 7 first. 
- * This confirm your network and ldap.forumsys.com server are working.
- * The output is long but acceptable since it give us the whole LDAP structure for example.com.
+  * This confirm your network and ldap.forumsys.com server are working.
+  * The output is long but acceptable since it give us the whole LDAP structure for example.com.
 
 ```
 -bash-4.2# ldapsearch -W -h ldap.forumsys.com -D "uid=tesla,dc=example,dc=com" -b "dc=example,dc=com"
