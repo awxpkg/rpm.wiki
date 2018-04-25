@@ -130,6 +130,21 @@ off
 ```
 * end
 # Errors
+* read-only-admin login but with warning message
+
+```
+DEBUG    django_auth_ldap search_s('DC=example,DC=com', 2, '(cn=%(user)s)') returned 1 objects: cn=read-only-admin,dc=example,dc=com
+DEBUG    django_auth_ldap Populating Django user read-only-admin
+WARNING  django_auth_ldap cn=read-only-admin,dc=example,dc=com does not have a value for the attribute givenName
+WARNING  django_auth_ldap cn=read-only-admin,dc=example,dc=com does not have a value for the attribute mail
+DEBUG    django_auth_ldap cn=read-only-admin,dc=example,dc=com is not a member of cn=read-only-admin,dc=example,dc=com
+DEBUG    django_auth_ldap search_s('DC=example,DC=com', 2, '(&(objectClass=group)(member=cn=read-only-admin,dc=example,dc=com))') returned 0 objects:
+DEBUG    django_auth_ldap cn=read-only-admin,dc=example,dc=com is not a member of cn= admins,ou=admins,dc=example,dc=com
+DEBUG    django_auth_ldap cn=read-only-admin,dc=example,dc=com is not a member of cn= scientists,ou=scientists,dc=example,dc=com
+DEBUG    django_auth_ldap cn=read-only-admin,dc=example,dc=com is not a member of cn= scientists,ou=scientists,dc=example,dc=com
+INFO     awx.api.generics User read-only-admin logged in.
+
+```
 * Failed to map the username to a DN.
 
 ```
