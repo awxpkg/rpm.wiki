@@ -107,3 +107,19 @@ blank
 blank
 ```
 
+# Errors
+* Failed to map the username to a DN.
+
+```
+[pid: 27|app: 0|req: 166/395] 192.168.1.103 () {42 vars in 789 bytes} [Wed Apr 25 22:04:34 2018] 
+  GET /api/login/ => generated 5680 bytes in 39 msecs (HTTP/1.1 200) 8 headers in 360 bytes (1 switches on core 0)
+192.168.1.103 - - [25/Apr/2018:22:04:34 +0000] 
+  "GET /api/login/ HTTP/1.1" 200 5680 "http://192.168.1.186/" "Mozilla/5.0 
+   (Windows NT 10.0; Win64; x64; rv:59.0) Gecko/20100101 Firefox/59.0"
+2018-04-25 22:04:34,642 DEBUG    django_auth_ldap search_s('DC=example,DC=com', 2, '(cn=%(user)s)') returned 0 objects:
+2018-04-25 22:04:34,643 DEBUG    django_auth_ldap Authentication failed for tesla: failed to map the username to a DN.
+  92.168.1.103 - - [25/Apr/2018:22:04:34 +0000] "POST /api/login/ HTTP/1.1" 401 5876 "http://192.168.1.186/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:59.0) Gecko/20100101 Firefox/59.0"
+[pid: 26|app: 0|req: 99/396] 192.168.1.103 () {46 vars in 906 bytes} [Wed Apr 25 22:04:34 2018] POST /api/login/ => generated 5876 bytes in 251 msecs (HTTP/1.1 401) 8 headers in 370 bytes (1 switches on core 0)
+
+```
+
