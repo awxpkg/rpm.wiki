@@ -4,6 +4,8 @@
   * So we don't have to spend time on debugging others' LDAP environment.
 * Goal is to have ***tesla*** scientist be able to login since he is in Scientist LDAP OU group. 
 * Tested on AWX 1.0.5.23 on CentOS 7.4 using docker install. 
+# Reference
+* https://django-auth-ldap.readthedocs.io/en/stable/index.html
 * [Read Tower's doc on LDAP config and concepts.](http://docs.ansible.com/ansible-tower/3.2.3/html/administration/ldap_auth.html)
 
 # Procedure
