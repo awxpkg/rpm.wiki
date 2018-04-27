@@ -124,7 +124,7 @@ off
 {
  "Scientists": {
   "organization": "Default",
-  "users": "CN=Scientists,ou=scientists,dc=example,dc=com"
+  "users": "CN=Scientists,ou=scientists,dc=example,dc=com",
   "remove": true
  }
 }
