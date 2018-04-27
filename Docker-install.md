@@ -74,12 +74,17 @@ REPOSITORY          TAG                 IMAGE ID            CREATED             
 -bash-4.2#  docker ps -a
 CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
 -bash-4.2#
-
- 1003  docker images
- 1004  docker ps -a
- 1005   docker stop $(docker ps -a -q)
- 1006  docker rm $(docker ps -a -q)
- 1007  docker ps -a
+```
+* Remove existing docker containers. (not an upgrade yet.)
+```
+docker images
+docker ps -a
+# Stop the docker
+docker stop $(docker ps -a -q)
+#
+docker rm $(docker ps -a -q)
+# make sure all container are gone.
+docker ps -a
 ```
 
 * Check out git
