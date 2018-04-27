@@ -78,7 +78,11 @@ CONTAINER ID        IMAGE               COMMAND             CREATED             
 ```
 * Remove existing docker containers. (not an upgrade yet.)
 ```
+# list out existing docker image we downloaded.
 docker images
+# remove older images
+docker rmi -f $(docker images -qa)
+# list out if there is any running container process.
 docker ps -a
 # Stop the docker
 docker stop $(docker ps -a -q)
