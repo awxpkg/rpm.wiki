@@ -1,5 +1,5 @@
 # Overview
-
+Following procedure was able to configure AWX to bind to a pure LDAP server.
 * This wiki procedure use [online LDAP test server from ldap.forumsys.com.](http://www.forumsys.com/tutorials/integration-how-to/ldap/online-ldap-test-server/)
   * So we don't have to spend time on debugging others' LDAP environment.
 * Goal is to have ***tesla*** scientist be able to login since he is in Scientist LDAP OU group. 
