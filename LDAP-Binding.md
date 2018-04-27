@@ -160,3 +160,16 @@ DEBUG    django_auth_ldap search_s('DC=example,DC=com', 2, '(cn=%(user)s)') retu
 DEBUG    django_auth_ldap Authentication failed for tesla: failed to map the username to a DN.
 ```
 
+* Example shown when you remove "{}" in LDAP ORGANIZATION MAP
+
+```
+{"Test Org": {"admins":"CN=Domain Admins,CN=Users,DC=example,DC=com","users:["CN=Domain Users,CN=Users,DC=example,DC=com"],"remove_users":true,"remove_admins":true},"Test Org2":
+{"admins":"CN=Administrators,CN=Builtin,DC=example,DC=com","users":true,"remove_users":true,"remove_admins":true}}
+```
+
+* Example shown when you remove "{}" in LDAP TEAM MAP
+
+```
+{"My Team": {"organization":"Test Org",   "users:["CN=Domain Users,CN=Users,DC=example,DC=com"],"remove_users":true} 
+{"Other Team": {"organization":"Test Org2","users:"CN=Other User,CN=Users,DC=example,DC=com"],"remove_users":false}
+```
