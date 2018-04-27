@@ -139,7 +139,22 @@ off
  docker logs -f awx_web
 ```
 * end
+
 # Errors
+* tesla login but with a warning.
+```
+2018-04-27 11:05:14,002 DEBUG    django_auth_ldap search_s('DC=example,DC=com', 2, '(uid=%(user)s)') returned 1 objects: uid=tesla,dc=example,dc=com
+2018-04-27 11:05:14,031 DEBUG    django_auth_ldap Created Django user tesla
+2018-04-27 11:05:14,031 DEBUG    django_auth_ldap Populating Django user tesla
+2018-04-27 11:05:14,031 WARNING  django_auth_ldap uid=tesla,dc=example,dc=com does not have a value for the attribute givenName
+2018-04-27 11:05:14,039 DEBUG    django_auth_ldap uid=tesla,dc=example,dc=com is not a member of cn=read-only-admin,dc=example,dc=com
+2018-04-27 11:05:14,043 DEBUG    django_auth_ldap search_s('DC=example,DC=com', 2, '(&(objectClass=group)(member=uid=tesla,dc=example,dc=com))') returned 0 objects:
+2018-04-27 11:05:14,047 DEBUG    django_auth_ldap uid=tesla,dc=example,dc=com is not a member of cn=admins,ou=admins,dc=example,dc=com
+2018-04-27 11:05:14,049 DEBUG    django_auth_ldap uid=tesla,dc=example,dc=com is not a member of cn=scientists,ou=scientists,dc=example,dc=com
+2018-04-27 11:05:14,135 DEBUG    django_auth_ldap uid=tesla,dc=example,dc=com is not a member of cn=scientists,ou=scientists,dc=example,dc=com
+2018-04-27 11:05:14,157 INFO     awx.api.generics User tesla logged in.
+
+```
 * read-only-admin login but with warning message
 
 ```
