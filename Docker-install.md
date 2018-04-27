@@ -251,3 +251,6 @@ root@18566213529e:/#
 
 ```
 * END
+# References:
+* https://blog.georgejose.com/moving-my-http-website-to-https-using-letsencrypt-haproxy-and-docker-deb56ff6be9b
+* https://www.codelitt.com/blog/nginx/
