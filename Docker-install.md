@@ -106,6 +106,22 @@ Sun Apr 15 00:52:27 EDT 2018
 ```
  rm -rf  /tmp/pgdocker/pgdata/*
 ```
+* see the current version from git command.
+```
+-bash-4.2# git log -1
+commit 1e4c2f6d4f641c49d2bc14817d10901684b7c92b
+Merge: 327d3c3 791cc06
+Author: Ryan Petrello <lists@ryanpetrello.com>
+Date:   Fri Apr 27 16:24:16 2018 -0400
+
+    Merge pull request #1814 from jaredevantabor/1811-sockets
+
+    Adds liveUpdates flag for the UI back in
+-bash-4.2# pwd
+/root/awx
+-bash-4.2#
+
+```
 * build
 ```
 cd /root/awx/installer
