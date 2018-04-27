@@ -90,7 +90,7 @@ off
 **ldap user search:**
 ```
 [
-"DC=example,DC=com", "SCOPE_SUBTREE", "(cn=%(user)s)"
+"DC=example,DC=com", "SCOPE_SUBTREE", "(uid=%(user)s)"
 ]
 ```
 **ldap group search:**
