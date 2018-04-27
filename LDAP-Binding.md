@@ -5,6 +5,7 @@ Following procedure was able to configure AWX to bind to a pure LDAP server.
 * Goal is to have ***tesla*** scientist be able to login since he is in Scientist LDAP OU group. 
 * Tested on AWX 1.0.5.23 on CentOS 7.4 using docker install. 
 * Tested on AWX 1.0.5.32 on Centos 7.4 using [rpm install](https://copr.fedorainfracloud.org/coprs/mrmeee/awx-dev/packages/).
+ * **The Save button doesn't work at first try, one need to logout and login as admin again, when asked for want to save change, we need to save the change(previous)**.
 # Reference
 * https://django-auth-ldap.readthedocs.io/en/stable/index.html
 * [Read Tower's doc on LDAP config and concepts.](http://docs.ansible.com/ansible-tower/3.2.3/html/administration/ldap_auth.html)
@@ -51,7 +52,6 @@ The list of users and groups available are displayed above.  For searching, edit
 ```
 
 ## LDAP auth setting in AWX.
- * **The save button doesn't work at first try, one need to login and login as admin again, when asked for want to save change, we need save the change(previous)**.
 
 * Sub category: ldap
 
