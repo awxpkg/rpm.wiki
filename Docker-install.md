@@ -58,16 +58,7 @@ CONTAINER ID   IMAGE      COMMAND       CREATED         STATUS         PORTS  NA
 CONTAINER ID    IMAGE          COMMAND       CREATED          STATUS          PORTS     NAMES
 
 ```
-* We should see following fresh/empty docker environment.
 
-```
--bash-4.2# docker ps -a
-CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
--bash-4.2# docker images
-REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
--bash-4.2#
-
-```
 # Install AWX  using docker
 
 * [Install docker on centos 7](https://www.server-world.info/en/note?os=CentOS_7&p=docker)
@@ -88,7 +79,7 @@ CONTAINER ID        IMAGE               COMMAND             CREATED             
 * Remove existing docker containers. (not an upgrade yet.)
 ```
 # list out existing docker image we downloaded.
-
+docker images
 # list out if there is any running container process.
 docker ps -a
 # Stop the docker
@@ -99,10 +90,18 @@ docker rm $(docker ps -a -q)
 
 # make sure all container are gone.
 docker ps -a
-
-docker images
 # remove older images
 docker rmi -f $(docker images -qa)
+```
+* We should see following fresh/empty docker environment.
+
+```
+-bash-4.2# docker ps -a
+CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
+-bash-4.2# docker images
+REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
+-bash-4.2#
+
 ```
 
 * Check out git
