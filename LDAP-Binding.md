@@ -175,7 +175,7 @@ DEBUG    django_auth_ldap cn=read-only-admin,dc=example,dc=com is not a member o
 INFO     awx.api.generics User read-only-admin logged in.
 
 ```
-* Failed to tesla user failed to login.
+*  tesla user failed to login.
  * [we need to replace cn to uid](https://stackoverflow.com/questions/37033097/using-django-auth-ldap-with-active-directory-authentication-failed-to-map-the-u?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa)
    * tesla DN started with uid=tesla, not cn=tesla.
  * Error message
