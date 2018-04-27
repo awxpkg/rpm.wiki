@@ -133,10 +133,15 @@ off
 ```
 # Debug
 
-* see the login status from awx_web.
+* see the ldap login status from awx_web.
 
 ```
  docker logs -f awx_web
+```
+* see the ldap login status if you are using awx-rpm instance.
+
+```
+tail -f /var/log/awx/web.log
 ```
 * end
 
