@@ -51,6 +51,7 @@ The list of users and groups available are displayed above.  For searching, edit
 ```
 
 ## LDAP auth setting in AWX.
+ * **The save button doesn't work at first try, one need to login and login as admin again, when asked for want to save change, we need save the change(previous)**.
 
 * Sub category: ldap
 
