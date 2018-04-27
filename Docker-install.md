@@ -168,7 +168,7 @@ ee8a11116705        ansible/awx_task:latest      "/tini -- /bin/sh ..."   6 hour
 18566213529e        postgres:9.6                 "docker-entrypoint..."   6 hours ago         Up 6 hours          5432/tcp                                              postgres
 -bash-4.2# 
 ```
-* connecting to postgres DB
+* connecting to postgres DB container.
 ```
 -bash-4.2# docker exec -it postgres bash
 root@18566213529e:/# su postgres
@@ -176,7 +176,8 @@ $ psql
 psql (9.6.8)
 Type "help" for help.
 ```
-* List out all the database.
+
+* List out all the database from postres account.
 
 ```
 postgres=# \l
@@ -194,6 +195,7 @@ postgres=# \l
 postgres=#
 
 ```
+
 * Connect to awx db.
 
 ```
