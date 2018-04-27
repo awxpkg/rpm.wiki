@@ -58,6 +58,7 @@ CONTAINER ID   IMAGE      COMMAND       CREATED         STATUS         PORTS  NA
 CONTAINER ID    IMAGE          COMMAND       CREATED          STATUS          PORTS     NAMES
 
 ```
+
 # Install AWX  using docker
 
 * [Install docker on centos 7](https://www.server-world.info/en/note?os=CentOS_7&p=docker)
@@ -108,6 +109,8 @@ Sun Apr 15 00:52:27 EDT 2018
 ```
 * see the current version from git command.
 ```
+-bash-4.2# git describe --long --first-parent |cut -f1-2 -d- |sed 's/-/./'
+1.0.6.1
 -bash-4.2# git log -1
 commit 1e4c2f6d4f641c49d2bc14817d10901684b7c92b
 Merge: 327d3c3 791cc06
