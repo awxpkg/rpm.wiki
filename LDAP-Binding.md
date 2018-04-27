@@ -11,6 +11,7 @@
 # Procedure
 * Do a ldapsearch test on your AWX. 
   * This confirm your network and ldap.forumsys.com server are working.
+  * run "yum install -y openldap-clients" if ldapsearch not installed already.
   * We should see [LDIF output from following command](https://github.com/awxpkg/rpm/blob/master/docs/ldap.forumsys.com.ldap.md).
 ```
 ldapsearch -x -H ldap://ldap.forumsys.com -D "uid=tesla,dc=example,dc=com" \
