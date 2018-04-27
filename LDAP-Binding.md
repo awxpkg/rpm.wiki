@@ -109,11 +109,11 @@ off
 ```
 {
   "Default": {
-   "admins": "CN= Admins,ou=admins,dc=example,dc=com”,
+   "admins": "CN= Admins,ou=admins,dc=example,dc=com",
    "remove_admins": false,
    "remove_users": false,
    "users": [
-    "CN= Scientists,ou=scientists,dc=example,dc=com”
+    "CN= Scientists,ou=scientists,dc=example,dc=com",
    ]
   }
 }
