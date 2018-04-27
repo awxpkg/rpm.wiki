@@ -129,7 +129,7 @@ docker logs -f rabbitmq
 docker logs -f postgres
 ```
 
-* Check http://192.168.1.140
+* Check http://192.168.1.186
 
 ## more docker admin examples
 
