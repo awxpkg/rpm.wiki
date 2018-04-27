@@ -58,7 +58,16 @@ CONTAINER ID   IMAGE      COMMAND       CREATED         STATUS         PORTS  NA
 CONTAINER ID    IMAGE          COMMAND       CREATED          STATUS          PORTS     NAMES
 
 ```
+* We should see following fresh/empty docker environment.
 
+```
+-bash-4.2# docker ps -a
+CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
+-bash-4.2# docker images
+REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
+-bash-4.2#
+
+```
 # Install AWX  using docker
 
 * [Install docker on centos 7](https://www.server-world.info/en/note?os=CentOS_7&p=docker)
