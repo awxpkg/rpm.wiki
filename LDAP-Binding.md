@@ -2,7 +2,7 @@
 Following procedure was able to configure AWX to bind to a pure LDAP server.
 * This wiki procedure use [online LDAP test server from ldap.forumsys.com.](http://www.forumsys.com/tutorials/integration-how-to/ldap/online-ldap-test-server/)
   * So we don't have to spend time on debugging others' LDAP environment.
-* Goal is to have ***tesla*** scientist be able to login since he is in Scientist LDAP OU group. 
+* Both **read-only-admin** and  ***tesla*** users are able to login. 
 * Tested on AWX 1.0.5.23 on CentOS 7.4 using docker install. 
 * Tested on AWX 1.0.5.32 on Centos 7.4 using [rpm install](https://copr.fedorainfracloud.org/coprs/mrmeee/awx-dev/packages/).
  * **The Save button doesn't work at first try, one need to logout and login as admin again, when asked for want to save change, we need to save the change(previous)**.
