@@ -197,3 +197,26 @@ DEBUG    django_auth_ldap Authentication failed for tesla: failed to map the use
 {"My Team": {"organization":"Test Org",   "users:["CN=Domain Users,CN=Users,DC=example,DC=com"],"remove_users":true} 
 {"Other Team": {"organization":"Test Org2","users:"CN=Other User,CN=Users,DC=example,DC=com"],"remove_users":false}
 ```
+# Direct update LDAP setting.
+* psql command.
+```
+UPDATE conf_setting  SET value = '"ldap://ldap.forumsys.com:389"'  WHERE key = 'AUTH_LDAP_SERVER_URI';
+UPDATE conf_setting  SET value = '"cn=read-only-admin,dc=example,dc=com"'  WHERE key = 'AUTH_LDAP_BIND_DN';
+UPDATE conf_setting  SET value = '"passowrd"'   WHERE key = 'AUTH_LDAP_BIND_PASSWORD';
+UPDATE conf_setting  SET value = 'admin'  WHERE key = 'AUTH_LDAP_USER_DN_TEMPLATE';
+UPDATE conf_setting  SET value = 'false'  WHERE key = 'AUTH_LDAP_START_TLS';
+UPDATE conf_setting  SET value = '["DC=example,DC=com", "SCOPE_SUBTREE", "(uid=%(user)s)"]'  WHERE key = 'AUTH_LDAP_USER_SEARCH';
+UPDATE conf_setting  SET value = '{"first_name": "givenName", "last_name": "sn", "email": "mail" }'  WHERE key = 'AUTH_LDAP_USER_ATTR_MAP';
+UPDATE conf_setting  SET value = '["DC=example,DC=com", "SCOPE_SUBTREE", "(objectClass=group)"]'  WHERE key = 'AUTH_LDAP_GROUP_SEARCH';
+UPDATE conf_setting  SET value = '"MemberDNGroupType"'  WHERE key = 'AUTH_LDAP_GROUP_TYPE';
+UPDATE conf_setting  SET value = '{"member_attr": "member", "name_attr": "cn"}' WHERE key = 'AUTH_LDAP_GROUP_TYPE_PARAMS';
+UPDATE conf_setting  SET value = '' WHERE key = 'AUTH_LDAP_REQUIRE_GROUP';
+UPDATE conf_setting  SET value = '' WHERE key = 'AUTH_LDAP_DENY_GROUP';
+UPDATE conf_setting  SET value = '{"is_superuser": "CN=read-only-admin,DC=example,DC=com"}'
+       WHERE key = 'AUTH_LDAP_USER_FLAGS_BY_GROUP';
+UPDATE conf_setting SET value ='{"Default": {"admins": "CN=Admins,ou=admins,dc=example,dc=com", "remove_admins": false, "remove_users": false, "users": [ "CN=Scientists,ou=scientists,dc=example,dc=com"]}}'
+WHERE key = 'AUTH_LDAP_ORGANIZATION_MAP';
+UPDATE conf_setting SET value='{"Scientists": { "organization": "Default", "users": ["CN=Scientists,ou=scientists,dc=example,dc=com"], "remove": true}}'
+WHERE key = 'AUTH_LDAP_TEAM_MAP';
+
+```
