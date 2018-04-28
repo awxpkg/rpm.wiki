@@ -248,20 +248,39 @@ awx=#
 
 Following example doesn't have a LDAP correct settings.
 ```
-awx=# select key from conf_setting where key like '%';
-                     key
----------------------------------------------
- AWX_TASK_ENV
- SOCIAL_AUTH_AZUREAD_OAUTH2_KEY
- SOCIAL_AUTH_AZUREAD_OAUTH2_SECRET
- SOCIAL_AUTH_AZUREAD_OAUTH2_ORGANIZATION_MAP
- SOCIAL_AUTH_AZUREAD_OAUTH2_TEAM_MAP
+awx=# select key from conf_setting where key like 'AUTH%';
+              key
+-------------------------------
  AUTH_LDAP_USER_DN_TEMPLATE
-(6 rows)
+ AUTH_LDAP_SERVER_URI
+ AUTH_LDAP_BIND_DN
+ AUTH_LDAP_BIND_PASSWORD
+ AUTH_LDAP_START_TLS
+ AUTH_LDAP_USER_SEARCH
+ AUTH_LDAP_USER_ATTR_MAP
+ AUTH_LDAP_GROUP_SEARCH
+ AUTH_LDAP_GROUP_TYPE
+ AUTH_LDAP_GROUP_TYPE_PARAMS
+ AUTH_LDAP_REQUIRE_GROUP
+ AUTH_LDAP_DENY_GROUP
+ AUTH_LDAP_USER_FLAGS_BY_GROUP
+ AUTH_LDAP_ORGANIZATION_MAP
+ AUTH_LDAP_TEAM_MAP
+(15 rows)
 
 awx=#
 
 ```
+## Insert LDAP setting directly.
+* due to this bug.
+* pg insert commands
+
+```
+INSERT INTO link (url, name)
+VALUES
+ ('http://www.postgresqltutorial.com','PostgreSQL Tutorial');
+```
+* end
 ## Errors
 
 * No home dir for postgres user on centos 7 host.
