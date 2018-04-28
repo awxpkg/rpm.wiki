@@ -93,6 +93,10 @@ docker ps -a
 # remove older images
 docker rmi -f $(docker images -qa)
 ```
+* Clean out existing pgdata dir
+```
+ rm -rf  /tmp/pgdocker/pgdata/*
+```
 * We should see following fresh/empty docker environment.
 
 ```
@@ -119,10 +123,7 @@ Resolving deltas: 100% (124579/124579), done.
 Sun Apr 15 00:52:27 EDT 2018
 -bash-4.2#
 ```
-* Clean out existing pgdata dir
-```
- rm -rf  /tmp/pgdocker/pgdata/*
-```
+
 * see the current version from git command.
 ```
 -bash-4.2# git describe --long --first-parent |cut -f1-2 -d- |sed 's/-/./'
