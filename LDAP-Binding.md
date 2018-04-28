@@ -89,15 +89,11 @@ off
 ```
 **ldap user search:**
 ```
-[
-"DC=example,DC=com", "SCOPE_SUBTREE", "(uid=%(user)s)"
-]
+["DC=example,DC=com", "SCOPE_SUBTREE", "(uid=%(user)s)"]
 ```
 **ldap group search:**
 ```
-[
-"DC=example,DC=com", "SCOPE_SUBTREE", "(objectClass=group)" 
-]
+["DC=example,DC=com", "SCOPE_SUBTREE", "(objectClass=group)"]
 ```
 **ldap user attribute map:**
 ```
@@ -109,27 +105,14 @@ off
 ```
 **ldap organization map:**
 ```
-{
-  "Default": {
-   "admins": "CN=Admins,ou=admins,dc=example,dc=com",
-   "remove_admins": false,
-   "remove_users": false,
-   "users": [
-    "CN=Scientists,ou=scientists,dc=example,dc=com"
-   ]
-  }
-}
+{"Default": { "admins": "CN=Admins,ou=admins,dc=example,dc=com", "remove_admins": false, "remove_users": false, "users": [ "CN=Scientists,ou=scientists,dc=example,dc=com" ]}}
+
 ```
 **ldap team map:**
 
 ```
-{
- "Scientists": {
-  "organization": "Default",
-  "users": ["CN=Scientists,ou=scientists,dc=example,dc=com"],
-  "remove": true
- }
-}
+{ "Scientists": { "organization": "Default", "users": ["CN=Scientists,ou=scientists,dc=example,dc=com"], "remove": true  } }
+
 ```
 # Debug
 
