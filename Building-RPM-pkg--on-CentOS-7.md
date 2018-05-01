@@ -1,4 +1,6 @@
 
+# Building on COPR.
+* https://copr.fedorainfracloud.org/coprs/mrmeee/awx-dev/packages/
 # OS prep
 
 * rpmbuild environment setup
