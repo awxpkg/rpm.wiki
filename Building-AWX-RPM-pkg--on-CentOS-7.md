@@ -32,9 +32,9 @@ export X_SCLS="`scl enable rh-git29 'echo $X_SCLS'`"
 -bash-4.2#
 
 ```
-# [AWX rpm build script.](https://github.com/MrMEEE/awx-build/)
+# [MrMEEE's awx build repo.](https://github.com/MrMEEE/awx-build/)
 
-* Following is script listing.
+* Following is script listing for AWX rpm build script.
 
 ```bash
 #!/bin/sh
