@@ -32,7 +32,10 @@ export X_SCLS="`scl enable rh-git29 'echo $X_SCLS'`"
 -bash-4.2#
 
 ```
-# [Building script using docker approach.](https://github.com/MrMEEE/awx-build/)
+# [AWX rpm build script.](https://github.com/MrMEEE/awx-build/)
+
+* Following is script listing.
+
 ```bash
 #!/bin/sh
 
